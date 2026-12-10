@@ -1,7 +1,7 @@
 {
   "name": "node-exporter.avado.dappnode.eth",
-  "version": "0.0.3",
-  "upstream": "v1.12.1",
+  "version": "0.0.4",
+  "upstream": "v1.13.1",
   "description": "Exposes this AVADO's hardware and OS metrics (CPU, memory, disk, network) for Prometheus.",
   "autoupdate": true,
   "title": "Node exporter",
