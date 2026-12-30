@@ -14,3 +14,7 @@ The host's root filesystem is mounted read-only at `/host` and node exporter run
 `--path.rootfs=/host`, so filesystem metrics describe the AVADO's disks.
 Network metrics describe this container's network interface (the package runs on the
 AVADO bridge network, not the host network).
+
+## Licence
+
+AVADO's own code in this repository is licensed under the [GNU General Public License v3.0](LICENSE). Programs and files from other projects that are used or packaged here keep their own licences.
